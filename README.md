@@ -1,16 +1,33 @@
-## Hi there 👋
+## Hi there, I’m Leslie 👋
 
-<!--
-**llcruzh/llcruzh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a Computer Science student at **Georgia State University** based in **Atlanta**, with a strong interest in backend and full-stack development.
 
-Here are some ideas to get you started:
+I enjoy building practical software systems that focus on clean architecture, thoughtful data modeling, and real-world problem solving.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 💻 What I’m working on
+- Backend & full-stack projects using **Python** and **Flask**
+- A personal developer portfolio (with a CLI-style interface 👀)
+- Strengthening fundamentals in data structures and algorithms
+
+### 🌱 What I’m learning
+- Flask application architecture
+- Git & GitHub workflows
+- Writing cleaner, more maintainable code
+
+### 🛠 Tech I use
+- **Languages:** Python, JavaScript, HTML, CSS, SQL
+- **Tools:** Git, GitHub, VS Code, Linux
+- **Concepts:** OOP, debugging, CRUD systems, basic web architecture
+
+---
+
+### 📌 Find me here
+- 🌐 Portfolio: https://llcruzh.github.io  
+- 💼 LinkedIn: https://linkedin.com/in/lcruzh  
+- 🧠 GitHub: you’re already here!
+
+---
+
+✨ *Always curious, always building.*
