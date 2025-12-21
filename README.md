@@ -1,4 +1,4 @@
-## Hi there, I’m Leslie 👋
+## Hi there, I’m Leslie!
 
 I’m a Computer Science student at **Georgia State University** based in **Atlanta**, with a strong interest in backend and full-stack development.
 
@@ -8,7 +8,6 @@ I enjoy building practical software systems that focus on clean architecture, th
 
 ### 💻 What I’m working on
 - Backend & full-stack projects using **Python** and **Flask**
-- A personal developer portfolio (with a CLI-style interface 👀)
 - Strengthening fundamentals in data structures and algorithms
 
 ### 🌱 What I’m learning
@@ -24,10 +23,6 @@ I enjoy building practical software systems that focus on clean architecture, th
 ---
 
 ### 📌 Find me here
-- 🌐 Portfolio: https://llcruzh.github.io  
-- 💼 LinkedIn: https://linkedin.com/in/lcruzh  
-- 🧠 GitHub: you’re already here!
-
----
-
-✨ *Always curious, always building.*
+- Portfolio: https://llcruzh.github.io
+-  LinkedIn: https://linkedin.com/in/lcruzh  
+- GitHub: you’re already here!
