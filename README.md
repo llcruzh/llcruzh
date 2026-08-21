@@ -2,19 +2,9 @@
 
 I’m a Computer Science student at **Georgia State University** based in **Atlanta**, with a strong interest in backend and full-stack development.
 
-I enjoy building practical software systems that focus on clean architecture, thoughtful data modeling, and real-world problem solving.
+I enjoy building practical software systems that focus on clean architecture, thoughtful data modeling, and real-world problem-solving.
 
 ---
-
-### 💻 What I’m working on
-- Backend & full-stack projects using **Python** and **Flask**
-- Strengthening fundamentals in data structures and algorithms
-
-### 🌱 What I’m learning
-- Flask application architecture
-- Git & GitHub workflows
-- Writing cleaner, more maintainable code
-
 ### 🛠 Tech I use
 - **Languages:** Python, JavaScript, HTML, CSS, SQL
 - **Tools:** Git, GitHub, VS Code, Linux
